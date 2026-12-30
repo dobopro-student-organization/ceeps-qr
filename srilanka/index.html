@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<!-- ▼ 行き先を変えるときは、下の行の url= のあとだけを書き換えてください ▼ -->
+<meta http-equiv="refresh" content="0; url=https://dobopro.jp/">
+<!-- ▲ ここまで ▲ -->
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CeePs スリランカ</title>
+</head>
+<body>
+<p>CeePs スリランカのページへ移動しています。</p>
+<p>自動で移動しないときは<a id="go" href="https://dobopro.jp/">ここ</a>を押してください。</p>
+<script>
+  // 上の meta タグに書いた行き先を読み取って移動します
+  var c = document.querySelector('meta[http-equiv="refresh"]').getAttribute('content');
+  var url = c.slice(c.indexOf('url=') + 4).trim();
+  document.getElementById('go').href = url;
+  location.replace(url);
+</script>
+</body>
+</html>
